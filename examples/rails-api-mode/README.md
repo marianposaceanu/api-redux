@@ -2,8 +2,8 @@
 
 This shared app backs every example in this repository.
 
-- Ruby: `4.0.1`
-- Rails: `8.1.2`
+- Ruby `4.0.10`
+- Rails `8.1.4.1`
 - Mode: API-only
 - Test framework: Minitest
 
